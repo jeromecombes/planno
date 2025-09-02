@@ -30,6 +30,11 @@
     <link rel='StyleSheet' href='{{ asset("themes/" ~ theme ~ "/" ~ theme ~ ".css") }}' type='text/css' media='all'/>
     {% endif %}
     <link rel='icon' type='image/png' href='{{ asset("favicon.ico") }}' />
+    <style media="screen">
+      .current-user-cell {
+        background-color: {{ config('Affichage-Agent') }};
+      }
+    </style>
   </head>
   <body>
     <!-- Affichage des messages d'erreur ou de confirmation venant de la page précedente-->
